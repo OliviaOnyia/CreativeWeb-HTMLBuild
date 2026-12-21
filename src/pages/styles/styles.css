@@ -1,0 +1,296 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+    font-family: sans-serif;
+}
+.hero-title{
+    text-transform: uppercase;
+}
+
+/*----------
+    navigation bar
+----------*/
+.navbar{
+    position: absolute;
+    top: 0;
+    left:0;
+    
+    width:100%;
+
+    background:rgba(0,0,0,0.25);
+
+    backdrop-filter:blur(2px); 
+
+    z-index:1000;
+
+    transition:all .3s ease; 
+
+}
+
+.navbar:hover{
+    background:rgba(0,0,0,0.5);
+}
+
+.nav-container{
+    display:flex;
+    justify-content:flex-end;
+
+    padding:20px 50px;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+
+    list-style:none;
+}
+
+.navbar ul{
+    display: flex;
+    justify-content: flex-end;
+
+    gap:40px;
+
+    padding:40px;
+
+    padding:20px 50px;
+
+    list-style:none;
+}
+
+.navbar a{
+    position:relative;
+
+    color:white;
+    text-decoration:none;
+
+    font-weight:300;
+    letter-spacing:2px;
+
+    transition:color .3s ease;
+} 
+
+.nav-links a{
+    position:relative;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:300;
+    letter-spacing:2px;
+
+    transition:color .3s ease;
+}
+
+.nav-links a::after{
+    content:"";
+
+    position:absolute;
+
+    bottom:-5px;
+    left:0;
+
+    width:0;
+    height:1px;
+
+    background:#ffffff;
+
+    transition: width .3s ease;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.navbar a:hover{
+    color:#a6a5eb;
+} 
+
+.nav-links a:active{
+    color:#ff7a7a;
+}
+
+/*----------
+    which nav page is active
+----------*/
+
+body.home-page .nav-home,
+body.about-page .nav-about,
+body.technical-page .nav-technical,
+body.artist-page .nav-artist,
+body.composer-page .nav-composer,
+body.contact-page .nav-contact{
+    color:#7fb8ff;
+}
+
+body.home-page .nav-home::after,
+body.about-page .nav-about::after,
+body.technical-page .nav-technical::after,
+body.artist-page .nav-artist::after,  
+body.composer-page .nav-composer::after,
+body.contact-page .nav-contact::after{
+    width:100%;
+    background:#7fb8ff;
+}
+
+/*----------
+    hero banner
+----------*/
+
+.hero{
+    position:relative; 
+    height:70vh;
+    overflow:hidden; 
+    border:none;
+    outline:none;
+
+/* this is a placeholder until images are placed for hero banner*/
+    background:linear-gradient(to right, #1a1a1a, #333);
+}
+
+.slides{
+    width:100%;
+    height:100%;
+    position:relative;
+    border:none;
+    outline:none;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+    /* object-fit:contain; */
+
+    opacity:0;
+    transition: opacity 1s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+img{
+    border:none;
+    outline:none;
+} 
+
+/*----------
+    hero text
+----------*/
+
+.hero-overlay{
+    position:absolute;
+    top:50%;
+    left:50%; 
+
+    transform:translate(-50%,-50%);
+    
+    text-align:center;
+    z-index:10;
+}
+
+.hero-overlay h1{
+    font-size:4rem;
+    font-weight:200;
+    letter-spacing:12px;
+}
+
+.divider{
+    width:250px;
+    height:1px;
+
+    background:white;
+
+    margin:20px auto;
+}
+
+.hero-overlay h4{
+    font-size:1rem;
+    font-weight:300;
+    letter-spacing:4px;
+} 
+
+/*----------
+    showcase grid
+----------*/ 
+
+.showcase-column{
+    text-align:center;
+}
+
+.tech-links{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+.tech-card{
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    min-height:150px;
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:4px;
+
+    text-decoration:none;
+    color:white;
+    transition:.3s ease;
+
+    overflow:hidden;
+
+}
+
+.tech-card img{
+     position: absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover; 
+
+    transition:transform .4s ease,
+                filter .4s ease;
+}
+
+.tech-card span{
+       position:relative;
+
+    z-index:2;
+
+    padding: 10px 20px;
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(4px);
+
+    border-radius:4px;
+
+    letter-spacing:2px;
+}
+
+
+.tech-card:hover{
+    transform:translateY(-5px);
+    border-color: #7fb8ff;
+    box-shadow: 0 10px 25px rgba(127,184,255,.2);
+}
