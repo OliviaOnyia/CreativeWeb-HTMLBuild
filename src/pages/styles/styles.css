@@ -123,19 +123,15 @@ body{
 
 body.home-page .nav-home,
 body.about-page .nav-about,
-body.technical-page .nav-technical,
-body.artist-page .nav-artist,
-body.composer-page .nav-composer,
-body.contact-page .nav-contact{
+body.technical-page .nav-projects
+{
     color:#7fb8ff;
 }
 
 body.home-page .nav-home::after,
 body.about-page .nav-about::after,
-body.technical-page .nav-technical::after,
-body.artist-page .nav-artist::after,  
-body.composer-page .nav-composer::after,
-body.contact-page .nav-contact::after{
+body.technical-page .nav-projects::after
+{
     width:100%;
     background:#7fb8ff;
 }
