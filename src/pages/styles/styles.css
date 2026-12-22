@@ -148,8 +148,8 @@ body.technical-page .nav-projects::after
     outline:none;
 
 /* this is a placeholder until images are placed for hero banner*/
-    background:linear-gradient(to right, #1a1a1a, #333);
-}
+    /* background:linear-gradient(to right, #1a1a1a, #333);
+} */
 
 .slides{
     width:100%;
