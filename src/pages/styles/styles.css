@@ -185,14 +185,34 @@ img{
 ----------*/
 
 .hero-overlay{
-    position:absolute;
+    /* position:absolute;
     top:50%;
     left:50%; 
 
     transform:translate(-50%,-50%);
     
     text-align:center;
-    z-index:10;
+    z-index:10; */ 
+    position:absolute;
+    z-index:2;
+    width:100%;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-text-panel{
+   background:rgba(0,0,0,.45);
+   padding:25px 45px;
+   text-align:center;
+   border-radius:8px;
+
+} 
+
+.hero-title {
+    color:white;
+    margin:0;
 }
 
 .hero-overlay h1{
@@ -201,20 +221,27 @@ img{
     letter-spacing:12px;
 }
 
+.hero-overlay h4{
+    /* font-size:1rem;
+    font-weight:300;
+    letter-spacing:4px; */
+    color:white;
+    margin:0;
+} 
+
+
 .divider{
-    width:250px;
+    /* width:250px;
     height:1px;
 
     background:white;
 
-    margin:20px auto;
+    margin:20px auto; */ 
+    width:100%;
+    height:2px;
+    background:rgba(255,255,255,0.8);
+    margin:15px auto;
 }
-
-.hero-overlay h4{
-    font-size:1rem;
-    font-weight:300;
-    letter-spacing:4px;
-} 
 
 /*----------
     showcase grid
