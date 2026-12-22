@@ -248,16 +248,24 @@ img{
 ----------*/ 
 
 .showcase-grid{
-    display:grid; 
-    grid-template-columns:repeat(1, minmax(0,1fr));
+    /* display:grid; 
+    grid-template-columns:repeat(3,1fr);
     gap:60px;
     max-width:900px; /*caps how wide the single column gets*/
-    margin: 0 auto; /*centers the grid*/
-    padding:clamp(32px, 6vw,100px) clamp(16px,4vw,48px);
+    /*margin: 0 auto; /*centers the grid*/
+    /*padding:clamp(32px, 6vw,100px) clamp(16px,4vw,48px); */ 
+
+    display:grid;
+    grid-template-columns:1fr; 
+    gap:40px;
+    width:100%;
+    padding:60px 20px; 
+    box-sizing:border-box;
 }
 
 .column{
-    text-align:center;
+    text-align:center; 
+    width:100%;
 } 
 
 .column h2{
@@ -287,13 +295,14 @@ img{
 } */
 
 /*----------
-tech boxes
+index tech boxes
 ----------*/
 
 .tech-links{
     display:flex;
     flex-direction:column;
     gap:25px;
+    width:100%; 
 
 }
 
@@ -302,19 +311,20 @@ tech boxes
     display:flex;
     justify-content:center;
     align-items:center;
-    width:100%;
+    width:80%;
     /*max-width:720px; /*optional:extra clamp is you want it slimmer */
-    margin:0, auto; /*centers the card inside .techlinks*/
-    min-height:150px;
+    margin:0 auto; /*centers the card inside .techlinks*/
+    min-height:250px;
+    max-width:720px;
 
-     background:rgba(255,255,255,.03);
+    background:rgba(255,255,255,.03);
 
     border:1px solid rgba(255,255,255,.08);
     border-radius:4px;
 
     text-decoration:none;
     color:white;
-    transition:.3s ease, box-shadow .3s ease;
+    transition:.3s ease;
 
     overflow:hidden;
 }
@@ -343,7 +353,7 @@ tech boxes
 } */
 
 .tech-card img{
-     position: absolute;
+    position: absolute;
 
     top:0;
     left:0;
@@ -358,7 +368,7 @@ tech boxes
 }
 
 .tech-card span{
-       position:relative;
+    position: relative;
 
     z-index:2;
 
@@ -378,18 +388,31 @@ tech boxes
     transform:translateY(-5px);
     border-color: #7fb8ff;
     box-shadow: 0 10px 25px rgba(127,184,255,.2);
-}
+} 
 /*----------
     reponsive
 ----------*/
+/*----------
+tablet
+----------*/
 
-@media (max-width:1000px){
-    .showcase-grid{
-        grid-template-columns:1fr;
+@media (max-width:900px){
+    .showcase-grid{ 
+        grid-template-columns:2fr;
     }
 
     .hero-overlay h1{
         font-size:2.5rem;
+    }
+}
+
+/*----------
+mobile
+----------*/
+
+@media(max-width:600px){
+    .showcase-grid{
+        grid-template-columns:1fr;
     }
 }
 
@@ -521,6 +544,34 @@ Technical art project home page
      width:90%;
 
      margin: 80px auto; 
+} 
+
+.project-grid{
+     /* position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    /*max-width:720px; /*optional:extra clamp is you want it slimmer */
+    /* margin:0, auto; /*centers the card inside .techlinks*/
+    /*min-height:150px;
+
+     background:rgba(255,255,255,.03);
+
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:4px;
+
+    text-decoration:none;
+    color:white;
+    transition:.3s ease, box-shadow .3s ease;
+
+    overflow:hidden; */ 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    width:70%;
+    margin:90px auto;
+
 }
 
 .tech-column{
@@ -599,7 +650,7 @@ Technical art project home page
     transform:scale(.98);
 }
 
-@media(max-width:1000px){
+@media(max-width:600px){
 
     .technical-grid{
         grid-template-columns: 1fr;
