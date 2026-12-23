@@ -686,13 +686,26 @@ project template//project pages
     padding:20px;
     background:rgba(255,255,255,.03);
     border:1px solid rgba(255,255,255,.1); 
-    line-height: 20px;
+    line-height: 1.7;
+    text-align:left;
+    box-sizing:border-box;
 }  
 
 .project-summary p{
     /* margin-top: 5px; */
     font-weight:100;
-    margin:auto;
+    margin:0 0 20px 0;
+} 
+
+/*remove spacing after the final paragraph*/
+.project-sumary p:last-child {
+    margin-bottom:0;
+}
+
+/*highlight important words*/
+.project-summary strong {
+    font-weight:600; 
+    color:dodgerblue;
 }
 
 /* PROJECT SNAPSHOT*/
@@ -771,6 +784,140 @@ project template//project pages
     line-height: 1.8;
     font-weight: 30;
 }
+
+
+/* TECHNICAL BREAKDOWN */
+
+.technical-breakdown {
+    width: 90%;
+    max-width: 1400px;
+    margin: 80px auto;
+}
+
+.technical-breakdown h2 {
+    margin-bottom: 25px;
+}
+
+
+/* TAB BUTTONS */
+
+.breakdown-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.tab-button {
+    padding: 15px 20px;
+
+    background: rgba(255,255,255,.03);
+    border: 1px solid rgba(255,255,255,.1); 
+    border-radius:20px; /*rounded corners*/
+
+    color: white;
+    font-size: .85rem;
+    font-weight: 300;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+/* HOVER */
+
+.tab-button:hover {
+    background: rgba(30,144,255,.1);
+    border-color: dodgerblue;
+}
+
+/* ACTIVE TAB */
+
+.tab-button.active {
+    background: rgba(30,144,255,.15);
+    border-color: dodgerblue;
+    color: dodgerblue;
+}
+
+
+/* CONTENT DISPLAY */
+
+.breakdown-display {
+    height: 250px;
+
+    padding: 30px;
+
+    background: rgba(255,255,255,.03);
+    border: 1px solid rgba(255,255,255,.1);
+
+    box-sizing: border-box;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* INDIVIDUAL CONTENT */
+
+.breakdown-content {
+    display: none;
+}
+
+.breakdown-content.active {
+    display: block;
+}
+
+.breakdown-content h3 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-top: 0;
+}
+
+.breakdown-content p {
+    font-size: .95rem;
+    font-weight: 300;
+    line-height: 1.8;
+}
+
+
+/* SCROLLBAR */
+
+.breakdown-display::-webkit-scrollbar {
+    width: 6px;
+}
+
+.breakdown-display::-webkit-scrollbar-track {
+    background: rgba(255,255,255,.03);
+}
+
+.breakdown-display::-webkit-scrollbar-thumb {
+    background: rgba(30,144,255,.5);
+    border-radius: 10px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .breakdown-tabs {
+        gap: 6px;
+    }
+
+    .tab-button {
+        padding: 12px;
+        font-size: .75rem;
+    }
+
+    .breakdown-display {
+        height: 280px;
+        padding: 20px;
+    }
+
+}
+
+
+
+
 
 /* post mortem */
 

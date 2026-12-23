@@ -37,11 +37,11 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
                    within a cohesive real-time scene. 
                 </p>
                    
-                <p>The Objective is to develop a structured environment to crate an immersive environment.
+                <p><strong>The Objective </strong>is to develop a structured environment to crate an immersive environment.
 
                 </p>
 
-                <p> Focus Areas: Environment Art • Modular Asset Development • Material Creation •
+                <p> <strong>Focus Areas</strong>: Environment Art • Modular Asset Development • Material Creation •
                     Blueprint Systems • Niagara • Cinematic Sequencing
                 </p>
         </div>
@@ -67,7 +67,7 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
             </div>
             <div>
                 <h3>STATUS</h3>
-                <p>Work In Progress</p>
+                <p>Completed (Phase 1)</p>
             </div>
         </div> 
 
@@ -97,50 +97,107 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
         </div>
     </section>
 
-<!--TECHNICAL BREAKDOWN-->
-    <section class="technical-breakdown">
-        <h3>TECHNICAL BREAKDOWN</h3>
-        <article class="breakdown-item">
-            <h3>01. Project Planning</h3>
+
+<!-- TECHNICAL BREAKDOWN -->
+
+<section class="technical-breakdown">
+
+    <h2>TECHNICAL BREAKDOWN</h2>
+
+    <!-- TAB BUTTONS -->
+
+    <div class="breakdown-tabs">
+
+        <button class="tab-button active" data-tab="planning">
+            01. Project Planning
+        </button>
+
+        <button class="tab-button" data-tab="assets">
+            02. Asset Development
+        </button>
+
+        <button class="tab-button" data-tab="implementation">
+            03. Technical Implementation
+        </button>
+
+        <button class="tab-button" data-tab="problems">
+            04. Problem Solving
+        </button>
+
+        <button class="tab-button" data-tab="results">
+            05. Final Result
+        </button>
+
+    </div>
+
+
+    <!-- TAB CONTENT -->
+
+    <div class="breakdown-display">
+
+        <article class="breakdown-content active" id="planning">
+
+            <h3>Project Planning</h3>
+
             <p>
-                Explain the inital concept, references,
+                Explain the initial concept, references,
                 project scope and planned workflow.
             </p>
-        </article> 
 
-        <article class="breakdown-item">
-            <h3>02. Asset Development</h3>
+        </article>
+
+
+        <article class="breakdown-content" id="assets">
+
+            <h3>Asset Development</h3>
+
             <p>
-                Explain how assets were modelled, organised, 
+                Explain how assets were modelled, organised,
                 textured and prepared for Unreal Engine.
             </p>
-        </article>  
 
-        <article class="breakdown-item">
-            <h3>03. Technical Implementation</h3>
+        </article>
+
+
+        <article class="breakdown-content" id="implementation">
+
+            <h3>Technical Implementation</h3>
+
             <p>
                 Explain the materials, Blueprints, Niagara
                 systems and other technical features.
             </p>
-        </article> 
 
-        <article class="breakdown-item">
-            <h3>04. Problem Solving</h3>
+        </article>
+
+
+        <article class="breakdown-content" id="problems">
+
+            <h3>Problem Solving</h3>
+
             <p>
-               Document technical challenges, investigations,
-               and solutions you implemented.
+                Document technical challenges, investigations
+                and solutions you implemented.
             </p>
-        </article> 
 
-        <article class="breakdown-item">
-            <h3>05. Final result</h3>
+        </article>
+
+
+        <article class="breakdown-content" id="results">
+
+            <h3>Final Result</h3>
+
             <p>
-                Explain what you achieved and how well the final result
-                met the original objectives.
+                Explain what you achieved and how well the
+                final result met the original objectives.
             </p>
-        </article> 
 
-    </section>
+        </article>
+
+    </div>
+
+</section>
+
 
     <!--post mortem-->
 
@@ -197,7 +254,8 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
     <script src="/src/pages/js/projects.js"></script> 
     <!--get the folder storing the project for the specific projects in the column-->
     <script src="/src/pages/js/galleryimages.js"></script>
-    <script src="/src/pages/js/gallery.js"></script>
+    <script src="/src/pages/js/gallery.js"></script> 
+    <script src="/src/pages/js/breakdown-tabs.js"></script>
 
   <footer>
         <div class="footer-content">
