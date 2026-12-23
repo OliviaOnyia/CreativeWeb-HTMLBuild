@@ -969,6 +969,45 @@ for responsive versions on phones and tablets
     }
 }
 
+/*----------
+CTA and callout section
+----------*/
+.callout {
+    text-align:center;
+    display:flex;
+    justify-content: center;
+    width:100%;
+    padding: 30ox 20px;
+    box-sizing:border-box; 
+
+}
+
+.cta{ /* adjust box width here*/
+   width:80%;
+   max-width: 650px;
+   text-align: center;
+   
+}
+
+.cta h3{ 
+    font-size: medium;
+    font-weight: 200;
+    margin: 10px 0;
+    line-height:1.7;
+}
+
+@media (max-width: 600px) {
+
+    .cta {
+        width: 95%;
+        padding: 15px 18px;
+    }
+
+    .cta h3 {
+        font-size: 0.9rem;
+    }
+
+}
 
 /*----------
     footer
