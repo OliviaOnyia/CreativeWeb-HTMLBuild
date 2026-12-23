@@ -679,13 +679,191 @@ project template//project pages
 /* summary box*/
 .project-summary{
     /* adjust width and height*/
-    width:70%; 
+    width:50%; 
     min-height:120px;
     margin:auto;
-    padding:30px;
+    padding:20px;
     background:rgba(255,255,255,.03);
     border:1px solid rgba(255,255,255,.1); 
+    line-height: 20px;
+}  
+
+.project-summary p{
+    /* margin-top: 5px; */
+    font-weight:100;
+    margin:auto;
+}
+
+/* PROJECT SNAPSHOT*/
+
+.project-snapshot,
+.technical-breakdown {
+    width:90%;
+    max-width: 1400px;
+    margin: 80px auto;
+}
+
+.project-snapshot {
+    padding:35px;
+    background:rgba(255,255,255,.03); 
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.snapshot-grid{
+    display:grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:25px; 
+    margin:30px 0;
+}
+
+.snapshot-grid h3,
+.development-objectives h3 {
+    font-size: .85rem; 
+    font-weight: 50;
+    letter-spacing:2px;
+    color: dodgerblue; 
 } 
+
+.snapshot-grid p,
+.development-objectives li {
+    font-size: .95rem;
+    line-height: 1.7;
+    font-weight: 300;
+}
+
+.development-objectives {
+    border-top: 1px solid rgba(255,255,255,.1);
+    padding-top:20px;
+}
+
+.development-objectives ul {
+    padding-left: 20px;
+}
+
+/* TECHNCIAL BREAKDOWN*/ 
+.technical-breakdown {
+    display:flex; 
+    flex-direction: column;
+    gap: 25px;
+} 
+
+.technical-breakdown > h2 {
+    margin-bottom: 15px;
+} 
+
+.breakdown-item {
+    padding: 30px;
+    background: rgba(255,255,255,.03);
+    border: 1px solid rgba(255,255,255,.1);
+    border-left: 3px solid dodgerblue ;
+} 
+
+.breakdown-item h3 {
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-top: 0;
+}
+
+.breakdown-item p {
+    max-width: 1000px;
+    font-size: .95rem;
+    line-height: 1.8;
+    font-weight: 30;
+}
+
+/* post mortem */
+
+.postmortem{
+
+    width:90%;
+    max-width:1400px;
+    margin: 80px auto;
+    padding:40px; 
+    box-sizing:border-box;
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.1);
+} 
+
+.postmortem-content{
+    display:grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:30px;
+    max-width:1200px;
+    margin:30px auto 0;
+}
+
+.postmortem-content article {
+    padding: 20px; 
+    border-left: 2px solid dodgerblue;
+    background: rgba(127,184,255,.02);
+}
+
+.postmortem-content h3 {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.postmortem-content p {
+    font-size: .9rem;
+    font-weight: 300;
+    line-height:1.8;
+}
+
+/*REPONSIVE*/
+
+@media (max-width: 800px) {
+    .snapshot-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .postmortem-content {
+        grid-template-columns: 1fr;
+    }
+    .project-snapshot,
+    .technical-breakdown,
+    .postmortem {
+        width:95%;
+    }
+}
+
+@media (max-width: 500px) {
+    .project-snapshot,
+    .postmortem {
+        padding:22px;
+    }
+    .snapshot-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* navigation*/
+
+.project-navigation{
+    
+    width:90%;
+    margin:100px auto;
+    
+    display:flex;
+    justify-content:center;
+    gap:120px;
+} 
+
+#previous-project,
+#next-project {
+    color: dodgerblue; 
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#previous-project:hover,
+#next-project:hover {
+    color: mediumpurple;
+   
+}
+
+#previous-project:active,
+#next-project:active {
+    color: gold;
+} 
+
 
 /* gallery layout*/
 
@@ -835,79 +1013,6 @@ project template//project pages
         order:2;
     }
 }
-
-
-/* post mortem */
-
-.postmortem{
-
-    width:90%;
-    margin: 80px auto;
-    padding:40px; 
-    background:rgba(255,255,255,.03);
-    border:1px solid rgba(255,255,255,.1);
-} 
-
-.postmortem-content{
-
-    max-width:1200px;
-    line-height:1.8;
-    margin:auto;
-}
-/* objectives and stats*/
-
-.project-info{
-    
-    width:90%;
-    margin:80px auto;
-    display:grid; 
-    /* adjust width ratio 60% 40% or 40% 60%*/
-    grid-template-columns: 1fr 1fr;
-    gap:50px;
-}
-
-/* boxes*/
-
-.objectives,
-.statistics{
-    padding:40px;
-    background:rgba(255,255,255,.03);
-    border:1px solid rgba(255,255,255,0.1);
-}
-
-/* navigation*/
-
-.project-navigation{
-    
-    width:90%;
-    margin:100px auto;
-    
-    display:flex;
-    justify-content:center;
-    gap:120px;
-} 
-
-#previous-project,
-#next-project {
-    color: dodgerblue; 
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-#previous-project:hover,
-#next-project:hover {
-    color: mediumpurple;
-   
-}
-
-#previous-project:active,
-#next-project:active {
-    color: gold;
-} 
-
-
-
-
 
 /*----------
 discipline links
