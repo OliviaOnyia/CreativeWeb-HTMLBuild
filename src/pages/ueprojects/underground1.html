@@ -140,8 +140,15 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
             <h3>Project Planning</h3>
 
             <p>
-                Explain the initial concept, references,
-                project scope and planned workflow.
+                <!-- Explain the initial concept, references,
+                project scope and planned workflow. --> 
+                <div class = "points">The Idea:</div> Based on a pinterest concept photo of an underground turbine, to where I then
+                built the idea to have a console, where a button press, stops blades from spinning-activates a 
+                timer of how long blades spin again-brightness of lights triggered and flicker on halfway through timer- 
+                lights go back to dim state and blades sping again. 
+                <br><div class= "points">The Plan:</div> I wanted to fully understand the complete workflow of a 3D artist and Technical Artist while
+                also noting the gaps in my learning that I would need to improve on while doing this project. It was a 
+                means of marking and indicating my gaps and where I would need to spend the most time on learning. </br>
             </p>
 
         </article>
@@ -152,8 +159,10 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
             <h3>Asset Development</h3>
 
             <p>
-                Explain how assets were modelled, organised,
-                textured and prepared for Unreal Engine.
+                <!-- Explain how assets were modelled, organised,
+                textured and prepared for Unreal Engine. --> 
+                <div class ="points">Assets: </div>Scaling was used by blenders 1cm (1 UE unit), exports were -Z up, 
+                all textures and bakes were done in blender. 
             </p>
 
         </article>
@@ -164,8 +173,11 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
             <h3>Technical Implementation</h3>
 
             <p>
-                Explain the materials, Blueprints, Niagara
-                systems and other technical features.
+                <!-- Explain the materials, Blueprints, Niagara
+                systems and other technical features. --> 
+                <div class= "points">Features:</div> Clean file naming & architecture, Atmospheric VFX system(mist-dust), 
+                State-driven machinery & lighting Rig(Console button-timer-flicker), 
+                Context-Sensitive Interactive State Machine (UI), Post-Process selection(console button)
             </p>
 
         </article>
@@ -176,8 +188,16 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
             <h3>Problem Solving</h3>
 
             <p>
-                Document technical challenges, investigations
-                and solutions you implemented.
+                <!-- Document technical challenges, investigations
+                and solutions you implemented. -->
+                <div class = "points">Challenges:</div> incorrect pivot points on export, incorrect snapping on 
+                modular tunnel pieces, turbine blade spin axis error(correct spin axis was y, was spinning on x),
+
+                <br> <div class = "points">Investigation:</div> I noticed that the console and button, though correct in sizing to model were very
+                small in game, so I did enlarge the console, while the button was slightly enlarged to be readable. </br>
+
+                <br><div class = "points">Solutions:</div> for the blade spin -> I used a make rotator and a add relative rotation to correct blade spin axis,
+                on wanting to rotate the mining lights->adding a rotator variable on the construction script (editable)</br>
             </p>
 
         </article>
@@ -188,8 +208,16 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
             <h3>Final Result</h3>
 
             <p>
-                Explain what you achieved and how well the
-                final result met the original objectives.
+                <!-- Explain what you achieved and how well the
+                final result met the original objectives. -->
+                Overall the main goal and general concept was done in the way how I wanted it to be, it was just the visuals that
+                need alot more work. So the next step would be to push further into getting the assets to look good,
+                push the boundary on the blueprints and clean them up and to fix all lighting, VFX and sequencer timing.
+                <br> <div class= "points">What I would Like to Work on: </div>turbine button color change (to add: OnPress-OnShutdown-ShutdownHalfway-Reset),
+                prevent key press spamming, a button locked-cooldown-retrigger on halfway logic, 
+                locking player character movement on seqeuncer triggers, fix WBP message ('Press R'
+                to stop display when timer resets when player is not in the checker), creating and adding trim sheets, and
+                cleaner Blueprints.</br>
             </p>
 
         </article>

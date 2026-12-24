@@ -104,40 +104,69 @@ what did you do? (explain your contribution) what does it demonstrate? (highligh
         <article class="breakdown-item">
             <h3>01. Project Planning</h3>
             <p>
-                Explain the inital concept, references,
-                project scope and planned workflow.
+                <!-- Explain the inital concept, references,
+                project scope and planned workflow. --> 
+                <br></br>
+                The concept was that the player character enters into a cave entrance  and stumbles
+                unto a sphere center piece that illuminates and gets brighton each tile step, that it 
+                shatters and casues a blinging light. I wanted to learn more about using sequencer and doing 
+                cut scenes, creating blueprints that working on proximity triggers that active or deactive
+                Niagara systems, count tiles activated and total and activate the overall sphere illumination.
             </p>
         </article> 
 
         <article class="breakdown-item">
             <h3>02. Asset Development</h3>
             <p>
-                Explain how assets were modelled, organised, 
-                textured and prepared for Unreal Engine.
+                <!-- Explain how assets were modelled, organised, 
+                textured and prepared for Unreal Engine. --> 
+                <br></br>
+                I had only modelled the short and tall pillars but did not do proper UV unwrapping
+                or proper scaling, as I was running chort on time and wanted to work on the concept more 
+                than focusing on the art side of things for this project. All other models were from the UE Fab
+                store.
             </p>
         </article>  
 
         <article class="breakdown-item">
             <h3>03. Technical Implementation</h3>
             <p>
-                Explain the materials, Blueprints, Niagara
-                systems and other technical features.
+                <!-- Explain the materials, Blueprints, Niagara
+                systems and other technical features. -->
+                <br></br>
+                The Blueprints all ran through the BP_TempleManager that check <strong>1</strong>
+                Tiles Activated and total (on total trigger full sphere brightness) <strong>2</strong>
+                On all tiles activated, play closed door (player gets locked in) <strong>3</strong>
+                Tells sphere to increase energy on the tiles activated. 
             </p>
         </article> 
 
         <article class="breakdown-item">
             <h3>04. Problem Solving</h3>
             <p>
-               Document technical challenges, investigations,
-               and solutions you implemented.
+               <!-- Document technical challenges, investigations,
+               and solutions you implemented. --> 
+               <br>Technical: setting up the Blueprint tiles to also trigger the pillars,
+               Sphere brightness being too bright on start (no steady illumination), Sequencer End scene trigger
+               on last tile failing and the Sphere explosion.</br>
+               <br>Personal: computer was in shop so I had 2 days to complete project. </br>
+               <br>Solutions: adding print strings to see what is failing, scaling back the scope of the project
+               to just tiles and sphere and having the pillars react on player proximity.</br>
             </p>
         </article> 
 
         <article class="breakdown-item">
             <h3>05. Final result</h3>
             <p>
-                Explain what you achieved and how well the final result
-                met the original objectives.
+                <!-- Explain what you achieved and how well the final result
+                met the original objectives. --> 
+                <br></br>
+                The End result was not really what I wanted but it was a good reminder to keep learning
+                espeically on the logic flow and vertex math. As much of my help was through ChatGPT to grasp what
+                I was looking at, trying to problem solve what I wanted to happen or troubleshooting issues.
+                The object of the tiles activating the sphere, the manager adding and finalizing the total of tiles to 
+                trigger the door close and the opening seqeuncer were went. But the tile to pillar triggers, sphere gradually
+                brightness and shatter and end scene were not, and that was ok.
             </p>
         </article> 
 

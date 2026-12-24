@@ -946,6 +946,10 @@ project template//project pages
     font-weight: 30;
 }
 
+.breakdown-item p strong {
+    color:dodgerblue;
+    font-weight:600;
+}
 
 /* TECHNICAL BREAKDOWN */
 
@@ -1039,6 +1043,9 @@ project template//project pages
     line-height: 1.8;
 }
 
+.points {
+    color:dodgerblue;
+}
 
 /* SCROLLBAR */
 
@@ -1056,9 +1063,9 @@ project template//project pages
 }
 
 
-/* MOBILE */
+/* tablets */
 
-@media (max-width: 768px) {
+@media (max-width: 980px) {
 
     .breakdown-tabs {
         gap: 6px;
@@ -1072,10 +1079,30 @@ project template//project pages
     .breakdown-display {
         height: 280px;
         padding: 20px;
+    } 
+    .project-summary {
+        width:95%;
     }
 
 }
 
+/*phones*/
+@media(max-width:400px) {
+    .breakdown-tabs {
+        gap:6px;
+    }
+    .tab-button {
+        padding:12px;
+        font-size:.75rem;
+    }
+    .breakdown-display {
+        height:280px;
+        padding:20px;
+    }
+    .project-summary {
+        width:65%;
+    }
+}
 
 
 
@@ -1180,6 +1207,12 @@ project template//project pages
 #next-project:active {
     color: gold;
 } 
+
+@media(max-width:400px) {
+    .project-navigation {
+        gap:40px;
+    }
+}
 
 
 /* gallery layout*/
@@ -1328,7 +1361,8 @@ project template//project pages
     }
     .thumbnail-grid{
         order:2;
-    }
+    } 
+    
 }
 
 /*----------
