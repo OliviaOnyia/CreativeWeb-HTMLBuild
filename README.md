@@ -30,4 +30,4 @@ I am a self-taught Technical & 3D Environment Artist and Composer focused on bri
 
 ### 📫 Let's Connect
 Open to **Junior/Associate Technical Artist**, **Environment Artist**, and **Multimedia/Game Studio** opportunities.  
-📧 [your.email@domain.com](mailto:your.email@domain.com)
+📧 [oliviaonyiamusic@gmail.com](oliviaonyiamusic@gmail.com)
