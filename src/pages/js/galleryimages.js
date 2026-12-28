@@ -2,112 +2,112 @@ const galleryImages = {
     //UE projects 
     underground1: [ 
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/BeforeAfterUEShot.png", 
             full:"./images/UndergroundTunnel/Part1/BeforeAfterUEShot.png",
             title:"Before and After UE Shot",
             caption:"Before and After UE Shot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEIngame30.png",
             full:"./images/UndergroundTunnel/Part1/UEIngame30.png",
             title:"Screenshot",
             caption:"Screenshot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEIngame29.png",
             full:"./images/UndergroundTunnel/Part1/UEIngame29.png",
             title:"Screenshot",
             caption:"Screenshot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEIngame11.png",
             full:"./images/UndergroundTunnel/Part1/UEIngame11.png",
             title:"Screenshot",
             caption:"Screenshot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEIngame10.png",
             full:"./images/UndergroundTunnel/Part1/UEIngame10.png",
             title:"Screenshot",
             caption:"Screenshot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEIngame9.png",
             full:"./images/UndergroundTunnel/Part1/UEIngame9.png",
             title:"Screenshot",
             caption:"Screenshot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEIngame6.png",
             full:"./images/UndergroundTunnel/Part1/UEIngame6.png",
             title:"Screenshot",
             caption:"Screenshot"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/UEPropBuild2.png",
             full:"./images/UndergroundTunnel/Part1/UEPropBuild2.png",
             title:"Scaling Check",
             caption:"Scaling Check"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/TunnelAssets1.png",
             full:"./images/UndergroundTunnel/Part1/TunnelAssets1.png",
             title:"Tunnel Assets-Blender",
             caption:"Tunnel Assets-Blender"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/TunnelAssets2.png",
             full:"./images/UndergroundTunnel/Part1/TunnelAssets2.png",
             title:"Tunnel Assets-Blender",
             caption:"Tunnel Assets-Blender"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/TurbineAssets.png",
             full:"./images/UndergroundTunnel/Part1/TurbineAssets.png",
             title:"Turbine Assets-Blender",
             caption:"Turbine Assets-Blender"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/MiningLightAsset.png",
             full:"./images/UndergroundTunnel/Part1/MiningLightAsset.png",
             title:"Mining Light Asset",
             caption:"Mining Light Asset"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/ConsoleAsets.png",
             full:"./images/UndergroundTunnel/Part1/ConsoleAsets.png",
             title:"Console Assets",
             caption:"Console Assets"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/Materials.png",
             full:"./images/UndergroundTunnel/Part1/Materials.png",
             title:"All Materials-Blender",
             caption:"All Materials-Blender"
         },
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/ErodedMetalMaterial.png",
             full:"./images/UndergroundTunnel/Part1/ErodedMetalMaterial.png",
             title:"Eroded Metal Material-Blender",
             caption:"Eroded Metal Material-Blender"
         }, 
         {
-            type: "image",
+            type:"image",
             thumb:"./images/UndergroundTunnel/Part1/RustandMetalMaterial.png",
             full:"./images/UndergroundTunnel/Part1/RustandMetalMaterial.png",
             title:"Rust and Clean Metal Blend Material-Blender",
