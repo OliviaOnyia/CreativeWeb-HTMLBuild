@@ -101,7 +101,7 @@ const galleryImages = {
         },
         {
             type: "image",
-            thumb:".images/UndergroundTunnel/Part1/ErodedMetalMaterial.png",
+            thumb:"./images/UndergroundTunnel/Part1/ErodedMetalMaterial.png",
             full:"./images/UndergroundTunnel/Part1/ErodedMetalMaterial.png",
             title:"Eroded Metal Material-Blender",
             caption:"Eroded Metal Material-Blender"

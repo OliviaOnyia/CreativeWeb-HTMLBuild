@@ -23,7 +23,7 @@ const projectGroup =
 
 // get that specific array
 const projectList =
-    projects[projectGroup];
+    projects[projectGroup] || [];
 
 //--------
 // find current project
