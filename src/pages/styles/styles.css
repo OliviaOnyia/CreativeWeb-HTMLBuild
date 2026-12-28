@@ -1082,6 +1082,10 @@ project template//project pages
     } 
     .project-summary {
         width:95%;
+        max-width: none;
+        flex:1 1 100%;
+        grid-column:1 / -1;
+        box-sizing: border-box;
     }
 
 }
