@@ -252,7 +252,7 @@ const galleryImages = {
         },
          {
             type:"image",
-            thumb:"./src/pages/images/Awaken/ShortPillar.png",
+            thumb:"../src/pages/images/Awaken/ShortPillar.png",
             full:"../src/pages/images/Awaken/ShortPillar.png",
             title:"Short Pillar asset -Blender",
             caption:"Blender Asset"
