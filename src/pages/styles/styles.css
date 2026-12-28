@@ -1065,7 +1065,7 @@ project template//project pages
 
 /* tablets */
 
-@media (max-width: 980px) {
+@media (max-width: 1400px) {
 
     .breakdown-tabs {
         gap: 6px;
